@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Reports</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Enterprise Dashboard</h1>
+        <nav aria-label="Main navigation">
+            <a href="./index.html">Dashboard</a>
+            <a href="./index.html#customers">Customers</a>
+            <a href="./page2.html" aria-current="page">Reports</a>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <aside>
+            <h2>Menu</h2>
+            <a href="./index.html">Overview</a>
+            <a href="./index.html#customers">Customers</a>
+            <a href="./page2.html">Reports</a>
+        </aside>
+
+        <main>
+            <h2>Business Reports</h2>
+            <p>Welcome to the business analytics and reports page.</p>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Total Customers</h3>
+                    <p id="reportCustomerCount">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Report Status</h3>
+                    <p>Active</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Registered Customer Details</h2>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Customer Name</th>
+                                <th scope="col">Email</th>
+                                <th scope="col">Phone</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reportCustomerList"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>About Reports</h2>
+                <p>
+                    This page displays customer statistics and
+                    registered customer information.
+                </p>
+                <a class="button-link" href="./index.html">
+                    Return to Dashboard
+                </a>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2027 Enterprise Dashboard. All rights reserved.</p>
+    </footer>
+</body>
+</html>

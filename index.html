@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Enterprise Dashboard</h1>
+        <nav aria-label="Main navigation">
+            <a href="./index.html">Dashboard</a>
+            <a href="./index.html#customers">Customers</a>
+            <a href="./page2.html">Reports</a>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <aside>
+            <h2>Menu</h2>
+            <a href="./index.html">Overview</a>
+            <a href="./index.html#customers">Customers</a>
+            <a href="./page2.html">Reports</a>
+        </aside>
+
+        <main>
+            <h2>Customer Management</h2>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Total Customers</h3>
+                    <p id="customerCount">0</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Add Customer</h2>
+
+                <form id="customerForm">
+                    <label for="customerName">Customer Name</label>
+                    <input id="customerName" type="text"
+                           placeholder="Enter customer name" required>
+
+                    <label for="customerEmail">Email Address</label>
+                    <input id="customerEmail" type="email"
+                           placeholder="Enter email address" required>
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input id="customerPhone" type="tel"
+                           placeholder="Enter phone number" required>
+
+                    <button type="submit" id="submitButton">
+                        Add Customer
+                    </button>
+                </form>
+
+                <p id="message" role="status" aria-live="polite"></p>
+            </section>
+
+            <section id="customers">
+                <h2>Customer List</h2>
+
+                <label for="searchCustomer">Search Customer</label>
+                <input id="searchCustomer" type="search"
+                       placeholder="Search customers">
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Name</th>
+                                <th scope="col">Email</th>
+                                <th scope="col">Phone</th>
+                                <th scope="col">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="customerList"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>About This Dashboard</h2>
+                <p>This dashboard helps manage customer information.</p>
+                <button type="button" id="openDialog">View Details</button>
+
+                <dialog id="detailsDialog">
+                    <h2>Dashboard Information</h2>
+                    <p>You can add, edit, delete and search customers.</p>
+                    <button type="button" id="closeDialog">Close</button>
+                </dialog>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2027 Enterprise Dashboard. All rights reserved.</p>
+    </footer>
+</body>
+</html>

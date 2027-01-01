@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #222;
+}
+
+header {
+  background: #1761a0;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 22px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.layout {
+  display: flex;
+  min-height: 75vh;
+}
+
+aside {
+  width: 210px;
+  flex-shrink: 0;
+  background: #e1eaf5;
+  padding: 20px;
+}
+
+aside a {
+  display: block;
+  margin: 18px 0;
+  color: #174b7b;
+  text-decoration: none;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #e8f0ff;
+  padding: 15px;
+  border-radius: 8px;
+  min-width: 180px;
+}
+
+.stat-card p {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button,
+.button-link {
+  display: inline-block;
+  background: #1761a0;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  margin: 10px 5px 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+button:hover,
+.button-link:hover {
+  background: #104575;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid orange;
+  outline-offset: 3px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: #1761a0;
+  color: white;
+}
+
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 25px;
+  max-width: 400px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  background: #1761a0;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 650px) {
+  .layout {
+      flex-direction: column;
+  }
+
+  aside {
+      width: 100%;
+  }
+
+  main {
+      padding: 12px;
+  }
+}
